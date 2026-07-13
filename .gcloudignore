@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+webhook.txt
+temp_emojis.txt
+Automated_Pipeline_Documentation.pdf
+requirements-sap.txt
+new_sap.py
+test_*.py
+fix_zoho.py
+get_token.py

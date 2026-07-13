@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local PDFs and temp files
+temp_*.pdf
+incoming_invoice_*.pdf
+
+# Local secrets / scratch files
+webhook.txt
+temp_emojis.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
